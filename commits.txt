@@ -1,0 +1,10 @@
+97af2b4 Revert "Add paragraph to index.html"
+7b7016d Add paragraph to index.html
+ce76f3e Resolve merge conflict
+12ad71c Change heading to Welcome to Git! in main
+b7760bb Change heading to Hello, Git World! in feature-text
+0fbf001 Merge pull request #1 from laskovskijilla-afk/feature-style
+1c224c7 Add test2-lyaskivskyi.txt in feature-style
+b770193 Add test file for Lyaskivskyi
+1763e76 Add blue CSS style to heading
+8019586 Add initial HTML file
